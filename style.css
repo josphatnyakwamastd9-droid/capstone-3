@@ -1,0 +1,176 @@
+/* Colorful Portfolio Website CSS */
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: linear-gradient(135deg, #f8ffae 0%, #43c6ac 100%);
+	color: #222;
+	margin: 0;
+	padding: 0;
+}
+
+header {
+	background: linear-gradient(90deg, #271101 0%, #ee0979 100%);
+	color: #fff;
+	padding: 2.5rem 0 1.5rem 0;
+	text-align: center;
+	box-shadow: 0 2px 12px rgba(238,9,121,0.08);
+}
+
+header h1 {
+	margin: 0;
+	font-size: 2.7rem;
+	letter-spacing: 2px;
+	text-shadow: 2px 2px 8px #ee0979aa;
+}
+
+header p {
+	margin: 0.5rem 0 0 0;
+	font-size: 1.2rem;
+	color: #ffe3e3;
+}
+
+nav {
+	margin-top: 1.2rem;
+}
+
+nav a {
+	color: #ffe3e3;
+	text-decoration: none;
+	margin: 0 1.3rem;
+	font-weight: 600;
+	font-size: 1.1rem;
+	transition: color 0.2s, text-shadow 0.2s;
+}
+
+nav a:hover {
+	color: #fff;
+	text-shadow: 0 0 8px #ee0979;
+}
+
+main {
+	max-width: 950px;
+	margin: 2.5rem auto;
+	background: #fffbe7;
+	border-radius: 16px;
+	box-shadow: 0 6px 32px rgba(255,106,0,0.10);
+	padding: 2.5rem 3rem;
+}
+
+section {
+	margin-bottom: 2.7rem;
+	border-radius: 12px;
+	box-shadow: 0 2px 12px rgba(67,198,172,0.07);
+	padding: 1.5rem 1.5rem 1.2rem 1.5rem;
+}
+
+section#about {
+	background: linear-gradient(120deg, #f7971e 0%, #ffd200 100%);
+	color: #222;
+}
+
+section#skills {
+	background: linear-gradient(120deg, #43c6ac 0%, #191654 100%);
+	color: #fff;
+}
+
+section#contact {
+	background: linear-gradient(120deg, #ee0979 0%, #ff6a00 100%);
+	color: #fff;
+}
+
+section#projects {
+	background: linear-gradient(120deg, #56ccf2 0%, #2f80ed 100%);
+	color: #fff;
+}
+
+section h2, section h3 {
+	margin-top: 0;
+	margin-bottom: 1rem;
+	font-size: 1.5rem;
+	letter-spacing: 1px;
+	text-shadow: 1px 1px 6px #fff6;
+}
+
+.project-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 1.5rem;
+}
+
+.project {
+	background: #fff;
+	border-radius: 8px;
+	padding: 1.2rem;
+	box-shadow: 0 2px 8px rgba(34,34,59,0.04);
+	transition: transform 0.2s, box-shadow 0.2s;
+	color: #222;
+}
+
+.project:hover {
+	transform: translateY(-5px) scale(1.03);
+	box-shadow: 0 6px 24px rgba(34,34,59,0.10);
+}
+
+.project h3 {
+	margin-top: 0;
+	color: #2f80ed;
+}
+
+.project p {
+	color: #222;
+	font-size: 1rem;
+}
+
+.skills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.7rem;
+	margin-top: 1rem;
+}
+
+.skill {
+	background: #fffbe7;
+	color: #191654;
+	padding: 0.5rem 1.2rem;
+	border-radius: 20px;
+	font-size: 1rem;
+	margin-bottom: 0.3rem;
+	font-weight: 500;
+	box-shadow: 0 1px 4px #19165422;
+}
+
+footer {
+	text-align: center;
+	padding: 1.5rem 0;
+	background: linear-gradient(90deg, #43c6ac 0%, #191654 100%);
+	color: #fff;
+	margin-top: 2.5rem;
+	font-size: 1rem;
+	border-radius: 0 0 16px 16px;
+}
+
+@media (max-width: 700px) {
+	main {
+		padding: 1.2rem 0.5rem;
+	}
+	.project-list {
+		grid-template-columns: 1fr;
+	}
+	section {
+		padding: 1rem 0.5rem;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
